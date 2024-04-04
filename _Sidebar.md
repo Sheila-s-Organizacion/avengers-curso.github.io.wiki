@@ -1,7 +1,7 @@
 # [Home](home)
 
-1. [informacion](informacion)
+1. [instalaciones](instalaciones)
 
 
 
-### footer
+## [contact](contact)
